@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Environment Variables (API keys!)
+.env
+
+# Model & Data (büyük dosyalar — isteğe bağlı)
+# model.pkl
+# scaler.pkl
+# imputer.pkl
+
+# ChromaDB (vektör veritabanı, her makinede yeniden oluşturulabilir)
+chroma_db/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test dosyaları
+test_*.py
+train_mock.py
+dummy_dataset.csv
+
+# Geçici dosyalar
+*.tmp
+*.log
+
+# Plots (SHAP grafikleri runtime'da üretilir)
+plots/
